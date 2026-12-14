@@ -1,0 +1,564 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Nova Digital is a creative digital agency building modern websites and digital experiences.">
+
+    <title>Nova Digital | Web Design & Digital Experiences</title>
+
+<meta name="description"
+content="Nova Digital creates modern, responsive websites, creative branding and digital experiences for growing businesses.">
+
+<meta name="keywords"
+content="Nova Digital, Web Design, Website Development, Branding, Digital Marketing">
+
+<meta name="author" content="Nova Digital">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="Nova Digital | Digital Agency">
+
+<meta property="og:description"
+content="We build modern digital experiences and creative websites.">
+
+<meta property="og:type" content="website">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <div class="logo">
+                NOVA<span>.</span>
+            </div>
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <!-- DESKTOP BUTTON -->
+            <a href="#contact" class="nav-btn">
+                Let's Talk
+            </a>
+
+            <!-- MOBILE CONTROLS -->
+            <div class="nav-controls">
+
+                <!-- DARK / LIGHT MODE -->
+                <button
+                    id="theme-toggle"
+                    class="theme-btn"
+                    aria-label="Switch theme">
+                    🌙
+                </button>
+
+                <!-- MOBILE MENU -->
+                <button
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">
+                CREATIVE DIGITAL AGENCY
+            </p>
+
+            <h1>
+                Designing Beyond
+                <span>Imagination.</span>
+            </h1>
+
+            <p class="hero-description">
+                We help businesses grow with modern websites,
+                creative designs and digital solutions.
+            </p>
+
+            <a href="#services" class="hero-btn">
+                Explore Our Services →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SERVICES SECTION ================= -->
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <p>
+            Creative solutions for growing businesses.
+        </p>
+
+        <div class="service-container">
+
+            <!-- SERVICE 1 -->
+            <div class="service-card">
+
+                <h3>Web Design</h3>
+
+                <p>
+                    Modern and responsive website designs
+                    that help businesses build their online presence.
+                </p>
+
+            </div>
+
+
+            <!-- SERVICE 2 -->
+            <div class="service-card">
+
+                <h3>Branding</h3>
+
+                <p>
+                    Building memorable brand identities
+                    with creative visuals and designs.
+                </p>
+
+            </div>
+
+
+            <!-- SERVICE 3 -->
+            <div class="service-card">
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    Helping businesses reach more customers
+                    through digital marketing solutions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PORTFOLIO SECTION ================= -->
+
+    <section class="portfolio" id="portfolio">
+
+        <h2>Our Recent Projects</h2>
+
+        <p>
+            Explore some sample projects from our digital studio.
+        </p>
+
+
+        <!-- PORTFOLIO FILTER BUTTONS -->
+
+        <div class="portfolio-filters">
+
+            <button
+                class="filter-btn active"
+                data-filter="all">
+                All Projects
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="websites">
+                Websites
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="branding">
+                Branding
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="marketing">
+                Marketing
+            </button>
+
+        </div>
+
+
+        <!-- PORTFOLIO PROJECTS -->
+
+        
+<div class="portfolio-container">
+
+    <!-- PROJECT 1: ECOMMERCE -->
+
+    <div class="portfolio-card"
+     data-category="websites"
+     data-project="shopify">
+
+        <div class="project-preview ecommerce-preview">
+
+            <div class="preview-navbar">
+                <strong>SHOPIFY.</strong>
+                <span>HOME &nbsp; SHOP &nbsp; CART</span>
+            </div>
+
+            <div class="preview-content">
+                <div>
+                    <small>NEW COLLECTION</small>
+                    <h2>Style Your<br>Everyday.</h2>
+                    <button>SHOP NOW</button>
+                </div>
+
+                <div class="preview-product">
+                    👜
+                </div>
+            </div>
+
+        </div>
+
+        <div class="project-info">
+            <span class="project-category">E-COMMERCE</span>
+            <h3>Online Shopping Store</h3>
+            <p>A modern shopping website concept.</p>
+            <a href="#contact" class="project-link">
+                Discuss a similar project →
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- PROJECT 2: RESTAURANT -->
+
+    <div class="portfolio-card"
+     data-category="branding"
+     data-project="restaurant">
+
+        <div class="project-preview restaurant-preview">
+
+            <div class="preview-navbar">
+                <strong>FOOD HOUSE.</strong>
+                <span>MENU &nbsp; ABOUT &nbsp; ORDER</span>
+            </div>
+
+            <div class="restaurant-content">
+                <small>FRESH & DELICIOUS</small>
+                <h2>Good Food.<br>Good Mood.</h2>
+                <button>EXPLORE MENU</button>
+            </div>
+
+        </div>
+
+        <div class="project-info">
+            <span class="project-category">BRANDING</span>
+            <h3>Restaurant Website</h3>
+            <p>A creative restaurant website concept.</p>
+            <a href="#contact" class="project-link">
+                Discuss a similar project →
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- PROJECT 3: BUSINESS -->
+
+    <div class="portfolio-card"
+     data-category="marketing"
+     data-project="business">
+
+        <div class="project-preview business-preview">
+
+            <div class="preview-navbar">
+                <strong>BUSINESS PRO.</strong>
+                <span>HOME &nbsp; SERVICES &nbsp; CONTACT</span>
+            </div>
+
+            <div class="business-content">
+                <small>GROW YOUR BUSINESS</small>
+                <h2>Think Bigger.<br>Grow Faster.</h2>
+                <button>GET STARTED</button>
+            </div>
+
+        </div>
+
+        <div class="project-info">
+            <span class="project-category">MARKETING</span>
+            <h3>Business Landing Page</h3>
+            <p>A professional business website concept.</p>
+            <a href="#contact" class="project-link">
+                Discuss a similar project →
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+
+    </section>
+    <!-- PROJECT DETAILS MODAL -->
+
+<div class="project-modal" id="project-modal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modal-close">
+            &times;
+        </button>
+
+        <h2 id="modal-title">Project Title</h2>
+
+        <p id="modal-description">
+            Project description goes here.
+        </p>
+
+        <h3>Technologies Used</h3>
+
+        <div class="modal-tags" id="modal-technologies"></div>
+
+        <h3>Key Features</h3>
+
+        <ul id="modal-features"></ul>
+
+    </div>
+
+</div>
+
+    <!-- ================= STATISTICS SECTION ================= -->
+
+    <section class="stats">
+
+        <div class="stat-box">
+
+            <h2>25+</h2>
+
+            <p>Sample Projects</p>
+
+        </div>
+
+
+        <div class="stat-box">
+
+            <h2>15+</h2>
+
+            <p>Sample Clients</p>
+
+        </div>
+
+
+        <div class="stat-box">
+
+            <h2>3+</h2>
+
+            <p>Sample Years</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about" id="about">
+
+        <h2>About Nova Digital</h2>
+
+        <p>
+            We are a creative digital agency focused on
+            designing beautiful websites and helping
+            businesses establish their online presence.
+
+            Our goal is to combine creativity, technology
+            and modern design to create meaningful
+            digital experiences.
+        </p>
+
+    </section>
+
+
+    <!-- ================= TESTIMONIALS SECTION ================= -->
+
+    <section class="testimonials" id="testimonials">
+
+        <h2>What People Say</h2>
+
+        <p>
+            Sample feedback for our creative agency.
+        </p>
+
+        <div class="testimonial-container">
+
+
+            <!-- TESTIMONIAL 1 -->
+
+            <div class="testimonial-card">
+
+                <h3>Rahul Sharma</h3>
+
+                <p class="role">
+                    Business Owner
+                </p>
+
+                <p>
+                    "The website design looks clean,
+                    modern and professional. Great work!"
+                </p>
+
+            </div>
+
+
+            <!-- TESTIMONIAL 2 -->
+
+            <div class="testimonial-card">
+
+                <h3>Priya Verma</h3>
+
+                <p class="role">
+                    Entrepreneur
+                </p>
+
+                <p>
+                    "A beautiful design and a smooth
+                    experience across different devices."
+                </p>
+
+            </div>
+
+
+            <!-- TESTIMONIAL 3 -->
+
+            <div class="testimonial-card">
+
+                <h3>Aman Singh</h3>
+
+                <p class="role">
+                    Startup Founder
+                </p>
+
+                <p>
+                    "The overall design is simple,
+                    attractive and easy to navigate."
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2>Let's Work Together</h2>
+
+        <p>
+            Have a project in mind? Get in touch with us.
+        </p>
+
+
+        <!-- CONTACT FORM -->
+
+        
+<form id="contact-form">
+
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Your Name"
+        required>
+
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Your Email"
+        required>
+
+    <textarea
+        id="message"
+        name="message"
+        placeholder="Your Message"
+        required></textarea>
+
+    <button type="submit" id="send-btn">
+        Send Message
+    </button>
+
+    <p id="form-status"></p>
+
+</form>
+
+
+        <!-- FORM RESPONSE -->
+
+        <p id="form-status" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- ================= SCROLL TO TOP ================= -->
+
+    <button
+        id="scroll-top"
+        title="Back to top"
+        aria-label="Scroll to top">
+
+        ↑
+
+    </button>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Nova Digital. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
